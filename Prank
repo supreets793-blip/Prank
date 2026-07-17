@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#000;
+    color:#ff0000;
+    font-size:60px;
+    font-family:Arial,sans-serif;
+    font-weight:bold;
+}
+</style>
+
+<script>
+setTimeout(function(){
+    window.location.href="https://results.pupexamination.ac.in/t8/results/results.php?rslstid=11084773";
+},3000);
+</script>
+
+</head>
+<body>
+😂 LAN TE VAJJ 😂
+</body>
+</html>
